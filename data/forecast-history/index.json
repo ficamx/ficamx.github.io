@@ -1,11 +1,11 @@
 {
   "started_at": "2026-11-12T19:40:47+09:00",
   "schema": 1,
-  "last_snapshot": "2026-12-09T15:02:37+09:00",
-  "last_path": "data/forecast-history/2026/12/09/1502.json",
-  "snapshot_count": 100,
-  "port_count": 43,
+  "last_snapshot": "2026-12-10T09:18:24+09:00",
+  "last_path": "data/forecast-history/2026/12/10/0918.json",
+  "snapshot_count": 101,
+  "port_count": 40,
   "forecast_days": 7,
   "interval_hours": 3,
-  "last_error_count": 0
+  "last_error_count": 3
 }
