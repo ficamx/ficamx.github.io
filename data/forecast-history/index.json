@@ -1,9 +1,9 @@
 {
   "started_at": "2026-11-12T19:40:47+09:00",
   "schema": 1,
-  "last_snapshot": "2026-12-13T10:26:32+09:00",
-  "last_path": "data/forecast-history/2026/12/13/1026.json",
-  "snapshot_count": 105,
+  "last_snapshot": "2026-12-14T03:17:52+09:00",
+  "last_path": "data/forecast-history/2026/12/14/0317.json",
+  "snapshot_count": 106,
   "port_count": 43,
   "forecast_days": 7,
   "interval_hours": 3,
